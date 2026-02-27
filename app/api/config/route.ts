@@ -19,11 +19,11 @@ declare global {
   type DangerConfig = typeof DANGER_CONFIG;
 }
 
-async function handle() {
+async function handles() {
   return NextResponse.json(DANGER_CONFIG);
 }
 
-export const GET = handle;
-export const POST = handle;
+export const GET = handles;
+export const POST = handles;
 
 export const runtime = "edge";
